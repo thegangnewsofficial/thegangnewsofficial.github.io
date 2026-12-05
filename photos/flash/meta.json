@@ -1,0 +1,1070 @@
+{
+ "hierro": {
+  "src": "photos/flash/hierro.jpg",
+  "credit": "Mataparda / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Timijiraque,_Playa_y_t%C3%BAnel,_El_Hierro.jpg",
+  "title": "File:Timijiraque, Playa y túnel, El Hierro.jpg"
+ },
+ "serbia": {
+  "src": "photos/flash/serbia.jpg",
+  "credit": "Faculty of Chemistry, University of Belgrade / Wikimedia Commons, CC BY 3.0 rs",
+  "page": "https://commons.wikimedia.org/wiki/File:Wiki_Loves_Science_Serbia_Faculty_of_Chemistry_5.jpg",
+  "title": "File:Wiki Loves Science Serbia Faculty of Chemistry 5.jpg"
+ },
+ "spain": {
+  "src": "photos/flash/spain.jpg",
+  "credit": "Javier Perez Montes / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_-_Madrid_03.jpg",
+  "title": "File:Congreso de los Diputados - Madrid 03.jpg"
+ },
+ "yemen": {
+  "src": "photos/flash/yemen.jpg",
+  "credit": "Hasso Hohmann / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanaa,_Yemen_(3).jpg",
+  "title": "File:Sanaa, Yemen (3).jpg"
+ },
+ "ship": {
+  "src": "photos/flash/ship.jpg",
+  "credit": "Calistemon / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_Sea_Etiquette_at_the_Kwinana_Bulk_Terminal,_August_2021_14.jpg",
+  "title": "File:Bulk carrier Sea Etiquette at the Kwinana Bulk Terminal, August 2021 14.jpg"
+ },
+ "kunar": {
+  "src": "photos/flash/kunar.jpg",
+  "credit": "Staff Sgt. Teddy Wade (U.S. Armed Forces) / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kunar_River_in_2009.jpg",
+  "title": "File:Aerial view of Kunar River in 2009.jpg"
+ },
+ "hormuz": {
+  "src": "photos/flash/hormuz.jpg",
+  "credit": "NASA / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
+  "title": "File:STS004-37-716 - Strait of Hormuz.jpg"
+ },
+ "islamabad": {
+  "src": "photos/flash/islamabad.jpg",
+  "credit": "Guilhem Vellut / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_in_Islamabad.jpg",
+  "title": "File:Faisal Mosque in Islamabad.jpg"
+ },
+ "storm": {
+  "src": "photos/flash/storm.jpg",
+  "credit": "Liz Roll / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:FEMA_-_38497_-_A_lineman_checks_downed_power_lines_in_Texas.jpg",
+  "title": "File:FEMA - 38497 - A lineman checks downed power lines in Texas.jpg"
+ },
+ "uefa": {
+  "src": "photos/flash/uefa.jpg",
+  "credit": "Florian Pépellin / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_UEFA_Nyon_(Suisse).JPG",
+  "title": "File:Siège UEFA Nyon (Suisse).JPG"
+ },
+ "omdurman": {
+  "src": "photos/flash/omdurman.jpg",
+  "credit": "ASIM / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Municipality_of_Omdurman_building.JPG",
+  "title": "File:Municipality of Omdurman building.JPG"
+ },
+ "narva": {
+  "src": "photos/flash/narva.jpg",
+  "credit": "Bestalex / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_Narva_(Estonia)_to_Ivangorod_fortress_(Russia)_across_Narva_River.jpg",
+  "title": "File:View from Narva (Estonia) to Ivangorod fortress (Russia) across Narva River.jpg"
+ },
+ "sweden": {
+  "src": "photos/flash/sweden.jpg",
+  "credit": "ArildV / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sveriges_riksdag_July_2025_01.jpg",
+  "title": "File:Sveriges riksdag July 2025 01.jpg"
+ },
+ "brazil": {
+  "src": "photos/flash/brazil.jpg",
+  "credit": "Senado Federal / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Planalto_em_2020.jpg",
+  "title": "File:Palácio do Planalto em 2020.jpg"
+ },
+ "un": {
+  "src": "photos/flash/un.jpg",
+  "credit": "PCN02WPS / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Secretariat_Building,_August_2021.jpg",
+  "title": "File:United Nations Secretariat Building, August 2021.jpg"
+ },
+ "beijing": {
+  "src": "photos/flash/beijing.jpg",
+  "credit": "Philip Nalangan / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg",
+  "title": "File:Great Hall of the People Beijing China.jpg"
+ },
+ "basra": {
+  "src": "photos/flash/basra.jpg",
+  "credit": "U.S. Navy photo by Photographer's Mate 1st Class Curt Cooper / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_051120-N-2445C-079_The_sun_rises_over_the_Al_Basra_Oil_Terminal_(ABOT)_in_the_North_Persian_Gulf.jpg",
+  "title": "File:US Navy 051120-N-2445C-079 The sun rises over the Al Basra Oil Terminal (ABOT) in the North Persian Gulf.jpg"
+ },
+ "icc": {
+  "src": "photos/flash/icc.jpg",
+  "credit": "Tony Webster / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_International_Criminal_Court_(ICC)_in_The_Hague.jpg",
+  "title": "File:The International Criminal Court (ICC) in The Hague.jpg"
+ },
+ "caribbean": {
+  "src": "photos/flash/caribbean.jpg",
+  "credit": "Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Sea_-_Long_Exposure.jpg",
+  "title": "File:Caribbean Sea - Long Exposure.jpg"
+ },
+ "capitol": {
+  "src": "photos/flash/capitol.jpg",
+  "credit": "Noclip / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+  "title": "Capitol Building Full View.jpg"
+ },
+ "nvidia": {
+  "src": "photos/flash/nvidia.jpg",
+  "credit": "Robbie Klinkenberg / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PNY_Nvidia_Quadro_P1000.jpg",
+  "title": "Nvidia Quadro P1000 graphics card"
+ },
+ "netflix": {
+  "src": "photos/flash/netflix.jpg",
+  "credit": "Coolcaesar at English Wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Netflix_headquarters.jpg",
+  "title": "File:Netflix headquarters.jpg"
+ },
+ "forthood": {
+  "src": "photos/flash/forthood.jpg",
+  "credit": "JOHN BYERLY, CIV / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Army_soldiers_put_a_concertina_wire_barrier_into_place_at_the_Main_Gate_Entrance_at_Fort_Hood,_Texas_010911-A-LE352-109.jpg",
+  "title": "File:US Army soldiers put a concertina wire barrier into place at the Main Gate Entrance at Fort Hood, Texas 010911-A-LE352-109.jpg"
+ },
+ "leavenworth": {
+  "src": "photos/flash/leavenworth.jpg",
+  "credit": "Don Middleton, U.S. Army / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Clocktower-Sherman-Grant-SheridanHalls_Nov-2002_0056.jpg",
+  "title": "File:Clocktower-Sherman-Grant-SheridanHalls Nov-2002 0056.jpg"
+ },
+ "whitehouse": {
+  "src": "photos/flash/whitehouse.jpg",
+  "credit": "Harrison Keely / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_White_House_North_Portico_in_Washington,_D.C.jpg",
+  "title": "The White House North Portico in Washington, D.C.jpg"
+ },
+ "losangeles": {
+  "src": "photos/flash/losangeles.jpg",
+  "credit": "Daniel Schwen / Wikimedia Commons, CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:USA_Santa_Monica_Beach_and_pier_CA.jpg",
+  "title": "File:USA Santa Monica Beach and pier CA.jpg"
+ },
+ "taybeh": {
+  "src": "photos/flash/taybeh.jpg",
+  "credit": "Abraham Sobkowski OFM / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taybeh_17.JPG",
+  "title": "File:Taybeh 17.JPG"
+ },
+ "kremlin": {
+  "src": "photos/flash/kremlin.jpg",
+  "credit": "Юрий Д.К. / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moscow_-_August_2025_-_Kremlin_Wall,_Senate_Palace.jpg",
+  "title": "File:Moscow - August 2025 - Kremlin Wall, Senate Palace.jpg"
+ },
+ "faa": {
+  "src": "photos/flash/faa.jpg",
+  "credit": "Runner1928 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg",
+  "title": "File:Federal Aviation Administration headquarters and sign.jpg"
+ },
+ "elysee": {
+  "src": "photos/flash/elysee.jpg",
+  "credit": "Gzen92 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palais_de_l%27%C3%89lys%C3%A9e_(Paris)_(5).jpg",
+  "title": "File:Palais de l'Élysée (Paris) (5).jpg"
+ },
+ "knesset": {
+  "src": "photos/flash/knesset.jpg",
+  "credit": "Clema12 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+  "title": "The Knesset building, Jerusalem"
+ },
+ "ecb": {
+  "src": "photos/flash/ecb.jpg",
+  "credit": "Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg",
+  "title": "File:Europäische Zentralbank Frankfurt.jpg"
+ },
+ "oxford": {
+  "src": "photos/flash/oxford.jpg",
+  "credit": "Julian Herzog (Website) / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera_Oxford_2018_04.jpg",
+  "title": "File:Radcliffe Camera Oxford 2018 04.jpg"
+ },
+ "baku": {
+  "src": "photos/flash/baku.jpg",
+  "credit": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Centro_hist%C3%B3rico,_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_221-223_HDR.jpg",
+  "title": "File:Centro histórico, Baku, Azerbaiyán, 2016-09-26, DD 221-223 HDR.jpg"
+ },
+ "baghdad": {
+  "src": "photos/flash/baghdad.jpg",
+  "credit": "Synaps commons / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Baghdad,_Iraq.jpg",
+  "title": "Sunset in Baghdad, Iraq.jpg"
+ },
+ "datacenter": {
+  "src": "photos/flash/datacenter.jpg",
+  "credit": "Carl Lender from Sunrise, USA / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+  "title": "File:Datacenter Server Racks (22370909788).jpg"
+ },
+ "alshifa": {
+  "src": "photos/flash/alshifa.jpg",
+  "credit": "Jaber Jehad Badwan / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Special_surgery_building_in_Al-Shifa_Hospital_Before_the_bombing.jpg",
+  "title": "File:Special surgery building in Al-Shifa Hospital Before the bombing.jpg"
+ },
+ "robot": {
+  "src": "photos/flash/robot.jpg",
+  "credit": "Om Umekar / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Humanoid_Robot_at_International_Exhibitions.jpg",
+  "title": "Humanoid Robot at International Exhibitions.jpg"
+ },
+ "u2": {
+  "src": "photos/flash/u2.jpg",
+  "credit": "Skyfaller / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:U2_360_tour_stage_-_Philadelphia_-_July_2011.jpg",
+  "title": "File:U2 360 tour stage - Philadelphia - July 2011.jpg"
+ },
+ "kurdistan-oil": {
+  "src": "photos/flash/kurdistan-oil.jpg",
+  "credit": "Sophia Shane / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ShaMaran%27s_Atrush_Field.jpg",
+  "title": "File:ShaMaran's Atrush Field.jpg"
+ },
+ "myanmar": {
+  "src": "photos/flash/myanmar.jpg",
+  "credit": "Gerd Eichmann / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anawma_Image-Mrauk_U-04-gje.jpg",
+  "title": "File:Anawma Image-Mrauk U-04-gje.jpg"
+ },
+ "cairo-mfa": {
+  "src": "photos/flash/cairo-mfa.jpg",
+  "credit": "kallerna / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Foreign_Ministry_Building_Cairo.jpg",
+  "title": "File:Foreign Ministry Building Cairo.jpg"
+ },
+ "luxury-car": {
+  "src": "photos/flash/luxury-car.jpg",
+  "credit": "Calreyn88 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferrari_488_Spider_8.jpg",
+  "title": "File:Ferrari 488 Spider 8.jpg"
+ },
+ "taiz": {
+  "src": "photos/flash/taiz.jpg",
+  "credit": "Rod Waddington / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_Taiz,_Yemen.jpg",
+  "title": "File:City of Taiz, Yemen.jpg"
+ },
+ "spb": {
+  "src": "photos/flash/spb.jpg",
+  "credit": "Alexxx Malev / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_And_Paul_Fortress_(216205569).jpeg",
+  "title": "File:Peter And Paul Fortress (216205569).jpeg"
+ },
+ "haiti": {
+  "src": "photos/flash/haiti.jpg",
+  "credit": "U.S. Navy photo by Chief Mass Communication Specialist James G. Pinsky / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Port-au-Prince_Haiti_2008.JPG",
+  "title": "File:Port-au-Prince Haiti 2008.JPG"
+ },
+ "cairo-ringroad": {
+  "src": "photos/flash/cairo-ringroad.jpg",
+  "credit": "Quintin Soloviev / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Ring_Road_in_Giza,_Egypt.jpg",
+  "title": "File:Cairo Ring Road in Giza, Egypt.jpg"
+ },
+ "ford-cologne": {
+  "src": "photos/flash/ford-cologne.jpg",
+  "credit": "Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford-Werke_K%C3%B6ln-Niehl-41066.jpg",
+  "title": "File:Ford-Werke Köln-Niehl-41066.jpg"
+ },
+ "tehran": {
+  "src": "photos/flash/tehran.jpg",
+  "credit": "Amin Yari / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tehran_skyline_from_Milad_Tower_by_Mojnews_06.jpg",
+  "title": "File:Tehran skyline from Milad Tower by Mojnews 06.jpg"
+ },
+ "oud": {
+  "src": "photos/flash/oud.jpg",
+  "credit": "Mutaz Awad / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arabic_musical_instruments_OUD.jpg",
+  "title": "File:Arabic musical instruments OUD.jpg"
+ },
+ "kyiv": {
+  "src": "photos/flash/kyiv.jpg",
+  "credit": "Levchuk Volodymyr (UAWeBeR) / Wikimedia Commons, CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ukraine-Kyiv-Maidan_Nezalezhnosti.JPG",
+  "title": "Maidan Nezalezhnosti, Kyiv"
+ },
+ "serail": {
+  "src": "photos/flash/serail.jpg",
+  "credit": "Pjposullivan1 / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Government_Palace,_Beirut.jpg",
+  "title": "File:Grand Serail, Government Palace, Beirut.jpg"
+ },
+ "jwa": {
+  "src": "photos/flash/jwa.jpg",
+  "credit": "Don Ramey Logan / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_Terminal_by_Don_Ramey_Logan.jpg",
+  "title": "File:John Wayne Airport Terminal by Don Ramey Logan.jpg"
+ },
+ "mod-london": {
+  "src": "photos/flash/mod-london.jpg",
+  "credit": "ArildV / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Defence_Main_Building_Mars_2014.jpg",
+  "title": "File:Ministry of Defence Main Building Mars 2014.jpg"
+ },
+ "sansad": {
+  "src": "photos/flash/sansad.jpg",
+  "credit": "Nikhilb239 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg",
+  "title": "File:Sansad Bhavan, Delhi, BNK.jpg"
+ },
+ "bitcoin": {
+  "src": "photos/flash/bitcoin.jpg",
+  "credit": "Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bitcoin,_Wroclaw_(P1180334).jpg",
+  "title": "Bitcoin, Wroclaw (P1180334).jpg"
+ },
+ "aboud-church": {
+  "src": "photos/flash/aboud-church.jpg",
+  "credit": "BasilMH / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Barbara_church_in_Aboud.jpg",
+  "title": "File:Saint Barbara church in Aboud.jpg"
+ },
+ "yaounde": {
+  "src": "photos/flash/yaounde.jpg",
+  "credit": "Frederic PAPY / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Primature_Yaound%C3%A9_Cameroun.jpg",
+  "title": "File:Primature Yaoundé Cameroun.jpg"
+ },
+ "f35": {
+  "src": "photos/flash/f35.jpg",
+  "credit": "Airman 1st Class Alexander Cook / US Air Force, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35_Heritage_Flight_Team_performs_in_Bell_Fort_Worth_Alliance_AirShow.jpg",
+  "title": "File:F-35 Heritage Flight Team performs in Bell Fort Worth Alliance AirShow.jpg"
+ },
+ "bellinzona": {
+  "src": "photos/flash/bellinzona.jpg",
+  "credit": "NAC / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TPF_Bellinzona_050516.jpg",
+  "title": "File:TPF Bellinzona 050516.jpg"
+ },
+ "asuncion": {
+  "src": "photos/flash/asuncion.jpg",
+  "credit": "P. S. F. Freitas / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n_skyline_from_Chaco'i.jpg",
+  "title": "File:Asunción skyline from Chaco'i.jpg"
+ },
+ "riyadh": {
+  "src": "photos/flash/riyadh.jpg",
+  "credit": "Mo-- / Wikimedia Commons, public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_New.jpg",
+  "title": "File:Riyadh Skyline New.jpg"
+ },
+ "brahmos": {
+  "src": "photos/flash/brahmos.jpg",
+  "credit": "Hemantphoto79 / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BRAHMOS_Launcher.JPG",
+  "title": "File:BRAHMOS Launcher.JPG"
+ },
+ "bushplane": {
+  "src": "photos/flash/bushplane.jpg",
+  "credit": "Brian A. Ridder / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bush_plane_at_Eklutna_Lake.jpg",
+  "title": "File:Bush plane at Eklutna Lake.jpg"
+ },
+ "nouadhibou": {
+  "src": "photos/flash/nouadhibou.jpg",
+  "credit": "Tinga more / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nouadhibou_port.jpg",
+  "title": "File:Nouadhibou port.jpg"
+ },
+ "bog-accra": {
+  "src": "photos/flash/bog-accra.jpg",
+  "credit": "Natsubee / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Ghana_High_Street.jpg",
+  "title": "File:Bank of Ghana High Street.jpg"
+ },
+ "cecot": {
+  "src": "photos/flash/cecot.jpg",
+  "credit": "Casa Presidencial, El Salvador / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_CECOT_(2).jpg",
+  "title": "File:Aerial view of CECOT (2).jpg"
+ },
+ "buffett": {
+  "src": "photos/flash/buffett.jpg",
+  "credit": "US International Trade Administration, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+  "title": "File:Warren Buffett at the 2015 SelectUSA Investment Summit.jpg"
+ },
+ "iowa-farmland": {
+  "src": "photos/flash/iowa-farmland.jpg",
+  "credit": "Wikimedia Commons, public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Farmland_outside_Pleasantville,_IA.JPG",
+  "title": "File:Farmland outside Pleasantville, IA.JPG"
+ },
+ "znpp": {
+  "src": "photos/flash/znpp.jpg",
+  "credit": "Ralf1969 / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kernkraftwerk_Saporischschja.JPG",
+  "title": "File:Kernkraftwerk Saporischschja.JPG"
+ },
+ "beijing-hall": {
+  "src": "photos/flash/beijing-hall.jpg",
+  "credit": "Philip Nalangan / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg",
+  "title": "File:Great Hall of the People Beijing China.jpg"
+ },
+ "nabatieh": {
+  "src": "photos/flash/nabatieh.jpg",
+  "credit": "The original uploader was Aboumael at French Wikipedia. / Wikimedia Commons, CC BY-SA 2.0 fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Gg_nabatieh.jpg",
+  "title": "File:Gg nabatieh.jpg"
+ },
+ "rayburn": {
+  "src": "photos/flash/rayburn.jpg",
+  "credit": "ajay_suresh / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rayburn_House_Office_Building_(RHOB)_(55255174942).jpg",
+  "title": "File:Rayburn House Office Building (RHOB) (55255174942).jpg"
+ },
+ "quebec": {
+  "src": "photos/flash/quebec.jpg",
+  "credit": "EgorovaSvetlana / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_Building_of_Quebec_Grande_All%C3%A9e_Qu%C3%A9bec_City_Canada.jpg",
+  "title": "File:Parliament Building of Quebec Grande Allée Québec City Canada.jpg"
+ },
+ "an26": {
+  "src": "photos/flash/an26.jpg",
+  "credit": "U.S. Navy photo by Mass Communication Specialist 1st Class Justin Stumberg/Relea / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_Navy_AN-26_Antonov_transport_aircraft_prepares_for_take_off_during_the_Sea_Breeze_2016.jpg",
+  "title": "File:Ukrainian Navy AN-26 Antonov transport aircraft prepares for take off during the Sea Breeze 2016.jpg"
+ },
+ "leinster": {
+  "src": "photos/flash/leinster.jpg",
+  "credit": "David Kernan / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg",
+  "title": "File:Leinster House in Dublin, seat of the Oireachtas.jpg"
+ },
+ "ofer": {
+  "src": "photos/flash/ofer.jpg",
+  "credit": "יורם שורק / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ofer_prison_entrance.jpg",
+  "title": "File:Ofer prison entrance.jpg"
+ },
+ "zacatecas": {
+  "src": "photos/flash/zacatecas.jpg",
+  "credit": "Vaquita marina / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_de_Zacatecas.jpg",
+  "title": "File:Panorama de Zacatecas.jpg"
+ },
+ "beirut-centre": {
+  "src": "photos/flash/beirut-centre.jpg",
+  "credit": "ansam61@hotmail.com / Wikimedia Commons, CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beirut_city_centre_BCC_-_panoramio.jpg",
+  "title": "File:Beirut city centre BCC - panoramio.jpg"
+ },
+ "caracas": {
+  "src": "photos/flash/caracas.jpg",
+  "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Caracas_3.jpg",
+  "title": "Panoramic view of Caracas 3.jpg"
+ },
+ "cherkasy": {
+  "src": "photos/flash/cherkasy.jpg",
+  "credit": "User:Вальдимар / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cherkasy_bridge.JPG",
+  "title": "File:Cherkasy bridge.JPG"
+ },
+ "algiers": {
+  "src": "photos/flash/algiers.jpg",
+  "credit": "Dreams / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Casbah_(Old_City_of_Algiers).jpg",
+  "title": "View of the Casbah (Old City of Algiers).jpg"
+ },
+ "orbit": {
+  "src": "photos/flash/orbit.jpg",
+  "credit": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+  "title": "File:North America from low orbiting satellite Suomi NPP.jpg"
+ },
+ "khartoum": {
+  "src": "photos/flash/khartoum.jpg",
+  "credit": "Shmyg / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khartoum_City_View.jpg",
+  "title": "File:Khartoum City View.jpg"
+ },
+ "channel4": {
+  "src": "photos/flash/channel4.jpg",
+  "credit": "Matt Brown / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Channel_4_headquarters,_124_Horseferry_Road_2025-06-27.jpg",
+  "title": "File:Channel 4 headquarters, 124 Horseferry Road 2025-06-27.jpg"
+ },
+ "westbank": {
+  "src": "photos/flash/westbank.jpg",
+  "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Israeli_settlement_near_Jericho,_West_Bank.jpg",
+  "title": "File:Israeli settlement near Jericho, West Bank.jpg"
+ },
+ "png-parliament": {
+  "src": "photos/flash/png-parliament.jpg",
+  "credit": "Brian ireland / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_1991-039_Parliament_House,_Port_Moresby_(33351725760).jpg",
+  "title": "File:Papua New Guinea 1991-039 Parliament House, Port Moresby (33351725760).jpg"
+ },
+ "damascus": {
+  "src": "photos/flash/damascus.jpg",
+  "credit": "Mohamad Emad Basha / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Mount_Qasioun,_Old_Damascus.jpg",
+  "title": "File:Umayyad Mosque, Mount Qasioun, Old Damascus.jpg"
+ },
+ "poundstretcher": {
+  "src": "photos/flash/poundstretcher.jpg",
+  "credit": "Graham Robson / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poundstretcher_store,_Front_Street,_Stanley_-_geograph.org.uk_-_6897580.jpg",
+  "title": "File:Poundstretcher store, Front Street, Stanley - geograph.org.uk - 6897580.jpg"
+ },
+ "nato": {
+  "src": "photos/flash/nato.jpg",
+  "credit": "Swadim / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_HQ_NATO_1.jpg",
+  "title": "File:New HQ NATO 1.jpg"
+ },
+ "kharkiv": {
+  "src": "photos/flash/kharkiv.jpg",
+  "credit": "Lystopad / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kharkiv_River_and_Kharkivska_Embankment_-_View_from_Kharkiv_Bridge.jpg",
+  "title": "File:Kharkiv River and Kharkivska Embankment - View from Kharkiv Bridge.jpg"
+ },
+ "scotus": {
+  "src": "photos/flash/scotus.jpg",
+  "credit": "USCapitol / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_Following_Facade_Restoration_(10542206014).jpg",
+  "title": "File:Supreme Court Following Facade Restoration (10542206014).jpg"
+ },
+ "chinese-cuisine": {
+  "src": "photos/flash/chinese-cuisine.jpg",
+  "credit": "David Pursehouse / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_dumplings_(Jiaozi)_(2196005904).jpg",
+  "title": "File:Chinese dumplings (Jiaozi) (2196005904).jpg"
+ },
+ "kampala": {
+  "src": "photos/flash/kampala.jpg",
+  "credit": "Thelifeofdaniel1994 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kampala_capital_of_Uganda_busy_streets.jpg",
+  "title": "File:Kampala capital of Uganda busy streets.jpg"
+ },
+ "bangui": {
+  "src": "photos/flash/bangui.jpg",
+  "credit": "Alllexxxis / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangui_City_Centre.jpg",
+  "title": "File:Bangui City Centre.jpg"
+ },
+ "ceuta": {
+  "src": "photos/flash/ceuta.jpg",
+  "credit": "Sachin / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_Ceuta.jpg",
+  "title": "File:City of Ceuta.jpg"
+ },
+ "kuwait": {
+  "src": "photos/flash/kuwait.jpg",
+  "credit": "Francisco Anzola / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_skyline_(39710595225).jpg",
+  "title": "File:Kuwait City skyline (39710595225).jpg"
+ },
+ "classroom": {
+  "src": "photos/flash/classroom.jpg",
+  "credit": "Bart Everson / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Classroom_142604.jpg",
+  "title": "File:Classroom 142604.jpg"
+ },
+ "dar": {
+  "src": "photos/flash/dar.jpg",
+  "credit": "Hanna / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dar_es_Salaam_city_centre.jpg",
+  "title": "File:Dar es Salaam city centre.jpg"
+ },
+ "tokyo-platform": {
+  "src": "photos/flash/tokyo-platform.jpg",
+  "credit": "Wikimedia Commons, CC BY-SA (see file page)",
+  "page": "https://commons.wikimedia.org/wiki/File:Chuo-Line_Platform.jpg",
+  "title": "File:Chuo-Line Platform.jpg"
+ },
+ "capetown": {
+  "src": "photos/flash/capetown.jpg",
+  "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_City_Bowl_and_Table_Mountain_at_dawn.jpg",
+  "title": "File:Cape Town City Bowl and Table Mountain at dawn.jpg"
+ },
+ "bougainville": {
+  "src": "photos/flash/bougainville.jpg",
+  "credit": "Biogeograph / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bagana.jpg",
+  "title": "File:Bagana.jpg"
+ },
+ "kaak": {
+  "src": "photos/flash/kaak.jpg",
+  "credit": "Xavier Gillet / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_Typical_bread_photo_picture_image_(9219121213).jpg",
+  "title": "File:Jerusalem - Typical bread photo picture image (9219121213).jpg"
+ },
+ "saxophone": {
+  "src": "photos/flash/saxophone.jpg",
+  "credit": "Sally V / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Saxophone.jpg",
+  "title": "File:A Saxophone.jpg"
+ },
+ "gaza-city": {
+  "src": "photos/flash/gaza-city.jpg",
+  "credit": "OneArmedMan / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG",
+  "title": "File:Gaza City.JPG"
+ },
+ "bangkok": {
+  "src": "photos/flash/bangkok.jpg",
+  "credit": "OPK-Photography / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangkok,_Thailand,_Sukhumvit_Skyline,_2024.jpg",
+  "title": "File:Bangkok, Thailand, Sukhumvit Skyline, 2024.jpg"
+ },
+ "chemical-plant": {
+  "src": "photos/flash/chemical-plant.jpg",
+  "credit": "Rolf Kickuth / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LudwigshafenBASF2017-07-29-12-44-06.jpg",
+  "title": "File:LudwigshafenBASF2017-07-29-12-44-06.jpg"
+ },
+ "algeria-forest": {
+  "src": "photos/flash/algeria-forest.jpg",
+  "credit": "Constantinpole / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Forest_Djbel_el_wahche_(Constantine,_Algeria).jpg",
+  "title": "File:Forest Djbel el wahche (Constantine, Algeria).jpg"
+ },
+ "niamey": {
+  "src": "photos/flash/niamey.jpg",
+  "credit": "Lars Rosendahl Appelquist / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Niamey,_Niger_8.jpg",
+  "title": "File:Niamey, Niger 8.jpg"
+ },
+ "sahel": {
+  "src": "photos/flash/sahel.jpg",
+  "credit": "NOAA, US Gov, Unidentified / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sahel_forest_near_Kayes_Mali.jpg",
+  "title": "File:Sahel forest near Kayes Mali.jpg"
+ },
+ "la-paz": {
+  "src": "photos/flash/la-paz.jpg",
+  "credit": "Parallelepiped09 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_La_Paz,_Bolivia.jpg",
+  "title": "File:City of La Paz, Bolivia.jpg"
+ },
+ "bannu": {
+  "src": "photos/flash/bannu.jpg",
+  "credit": "FawadyassinBangash / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Hills,_Bannu_Khyber_Pakhtukhwa.jpg",
+  "title": "File:Red Hills, Bannu Khyber Pakhtukhwa.jpg"
+ },
+ "ankara": {
+  "src": "photos/flash/ankara.jpg",
+  "credit": "YGulyayeva / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ankara_city.jpg",
+  "title": "File:Ankara city.jpg"
+ },
+ "sant-boi": {
+  "src": "photos/flash/sant-boi.jpg",
+  "credit": "Jordi Capdevila Solà / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Viaducte_de_Sant_Boi_de_Llobregat_09.jpg",
+  "title": "File:Viaducte de Sant Boi de Llobregat 09.jpg"
+ },
+ "baringo": {
+  "src": "photos/flash/baringo.jpg",
+  "credit": "Peter Gatheru / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Baringo_12.jpg",
+  "title": "File:Lake Baringo 12.jpg"
+ },
+ "turkana": {
+  "src": "photos/flash/turkana.jpg",
+  "credit": "SellyDessy / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Turkana_County,_Naipekarr.jpg",
+  "title": "File:Turkana County, Naipekarr.jpg"
+ },
+ "la": {
+  "src": "photos/flash/la.jpg",
+  "credit": "ItzAPotato2009 / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Skyline;_August_30,_2022.jpg",
+  "title": "File:Los Angeles Skyline; August 30, 2022.jpg"
+ },
+ "muzaffarabad": {
+  "src": "photos/flash/muzaffarabad.jpg",
+  "credit": "Mariaivon / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Muzaffarabad_city,_Azad_Kashmir_2019-06-07.jpg",
+  "title": "File:Muzaffarabad city, Azad Kashmir 2019-06-07.jpg"
+ },
+ "yueyang": {
+  "src": "photos/flash/yueyang.jpg",
+  "credit": "U.S. Navy photo by Mass Communication Specialist 1st Class Shannon Renfroe / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:People%27s_Republic_of_China_frigate_PLA(N)_Yueyang_(FF_575)_steams_in_formation_during_Rim_of_the_Pacific_(RIMPAC)_Exercise_2014.jpg",
+  "title": "File:People's Republic of China frigate PLA(N) Yueyang (FF 575) steams in formation during Rim of the Pacific (RIMPAC) Exercise 2014.jpg"
+ },
+ "atacama": {
+  "src": "photos/flash/atacama.jpg",
+  "credit": "Emilio Erazo-Fischer (Flickr profile) / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Giant_of_Atacama.jpg",
+  "title": "File:The Giant of Atacama.jpg"
+ },
+ "berlaymont": {
+  "src": "photos/flash/berlaymont.jpg",
+  "credit": "EmDee / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+  "title": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg"
+ },
+ "horn": {
+  "src": "photos/flash/horn.jpg",
+  "credit": "MODIS Land Rapid Response Team, NASA GSFC / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Horn_of_Africa_(MODIS_2025-03-24).jpg",
+  "title": "File:The Horn of Africa (MODIS 2025-03-24).jpg"
+ },
+ "westminster": {
+  "src": "photos/flash/westminster.jpg",
+  "credit": "Colin / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+  "title": "File:Palace of Westminster from the dome on Methodist Central Hall.jpg"
+ },
+ "benghazi": {
+  "src": "photos/flash/benghazi.jpg",
+  "credit": "Salema younus / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Benghazi_2.jpg",
+  "title": "File:Port of Benghazi 2.jpg"
+ },
+ "northsea": {
+  "src": "photos/flash/northsea.jpg",
+  "credit": "Gary Bembridge from London, UK / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:North_Sea_oil_rig.jpg",
+  "title": "File:North Sea oil rig.jpg"
+ },
+ "pirogues": {
+  "src": "photos/flash/pirogues.jpg",
+  "credit": "Nsoderblom / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg",
+  "title": "File:Fishing Fleet, Saint Louis, Senegal.jpg"
+ },
+ "oslo": {
+  "src": "photos/flash/oslo.jpg",
+  "credit": "Ryan Hodnett / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo,_Norway_2020-09-16.jpg",
+  "title": "File:Oslo Rådhus - Oslo City Hall - Oslo, Norway 2020-09-16.jpg"
+ },
+ "oilrig-kenya": {
+  "src": "photos/flash/oilrig-kenya.jpg",
+  "credit": "Emengich / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oil_drilling_rig.jpg",
+  "title": "File:Oil drilling rig.jpg"
+ },
+ "nepal-flood": {
+  "src": "photos/flash/nepal-flood.jpg",
+  "credit": "Landsat 9 via USGS, processed by User:Chorchapu / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Landsat_Nepal_flood_2026-08-26.png",
+  "title": "File:Landsat Nepal flood 2026-08-26.png"
+ },
+ "yueyang-egypt": {
+  "src": "photos/flash/yueyang-egypt.jpg",
+  "credit": "U.S. Navy photo by Mass Communication Specialist 1st Class Shannon Renfroe / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:People%27s_Republic_of_China_frigate_PLA(N)_Yueyang_(FF_575)_steams_in_formation_during_Rim_of_the_Pacific_(RIMPAC)_Exercise_2014.jpg",
+  "title": "File:People's Republic of China frigate PLA(N) Yueyang (FF 575) steams in formation during Rim of the Pacific (RIMPAC) Exercise 2014.jpg"
+ },
+ "pituffik": {
+  "src": "photos/flash/pituffik.jpg",
+  "credit": "Lt. Alex Fairbanks / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pituffik_Space_Base_-_Greenland_-_230829-N-AD347-2007.jpg",
+  "title": "File:Pituffik Space Base - Greenland - 230829-N-AD347-2007.jpg"
+ },
+ "botswana-elephants": {
+  "src": "photos/flash/botswana-elephants.jpg",
+  "credit": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elefantes_africanos_de_sabana_(Loxodonta_africana),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_25.jpg",
+  "title": "File:Elefantes africanos de sabana (Loxodonta africana), parque nacional de Chobe, Botsuana, 2018-07-28, DD 25.jpg"
+ },
+ "rockefeller": {
+  "src": "photos/flash/rockefeller.jpg",
+  "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Christmas_Tree_December_2022.jpg",
+  "title": "File:Rockefeller Center Christmas Tree December 2022.jpg"
+ },
+ "tianjin": {
+  "src": "photos/flash/tianjin.jpg",
+  "credit": "Francisco Anzola / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianjin_Skyline_(6228618578).jpg",
+  "title": "File:Tianjin Skyline (6228618578).jpg"
+ },
+ "dhaka-parliament": {
+  "src": "photos/flash/dhaka-parliament.jpg",
+  "credit": "Sabbir Sohan / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sher-E-Bangla_Nagar,_Dhaka,_Bangladesh_-_panoramio.jpg",
+  "title": "File:Sher-E-Bangla Nagar, Dhaka, Bangladesh - panoramio.jpg"
+ },
+ "czestochowa": {
+  "src": "photos/flash/czestochowa.jpg",
+  "credit": "Yarl / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cz%C4%99stochowa_-_Jasna_G%C3%B3ra_Gate_01.jpg",
+  "title": "File:Częstochowa - Jasna Góra Gate 01.jpg"
+ },
+ "montevideo": {
+  "src": "photos/flash/montevideo.jpg",
+  "credit": "Tiana Gerfauo Gonzalez / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_Legislativo,_Montevideo,_Uruguay.JPG",
+  "title": "File:Palacio Legislativo, Montevideo, Uruguay.JPG"
+ },
+ "seoulcourt": {
+  "src": "photos/flash/seoulcourt.jpg",
+  "credit": "Seoul Institute / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg",
+  "title": "Supreme Court of Korea (2020).jpg"
+ },
+ "budhigandaki": {
+  "src": "photos/flash/budhigandaki.jpg",
+  "credit": "Gaurav Dhwaj Khadka / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Budi_Gandaki_River.jpg",
+  "title": "Budi Gandaki River.jpg"
+ },
+ "indiaparliament": {
+  "src": "photos/flash/indiaparliament.jpg",
+  "credit": "Pinakpani / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_of_India_in_New_Delhi_05.jpg",
+  "title": "Parliament of India in New Delhi 05.jpg"
+ },
+ "beirut": {
+  "src": "photos/flash/beirut.jpg",
+  "credit": "Heinz Hövel / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beirut,_Central_District,_Nejmeh_Square.jpg",
+  "title": "Nejmeh Square, Beirut Central District"
+ },
+ "parisassembly": {
+  "src": "photos/flash/parisassembly.jpg",
+  "credit": "Ex13 / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon_Assembl%C3%A9e_nationale.JPG",
+  "title": "Palais Bourbon Assemblée nationale.JPG"
+ },
+ "euflags": {
+  "src": "photos/flash/euflags.jpg",
+  "credit": "Thijs ter Haar / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:European_Union_Flags_2.jpg",
+  "title": "European Union Flags 2.jpg"
+ },
+ "pumpjack": {
+  "src": "photos/flash/pumpjack.jpg",
+  "credit": "Arne Hückelheim / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pumpjacks.JPG",
+  "title": "Pumpjacks.JPG"
+ },
+ "pacific": {
+  "src": "photos/flash/pacific.jpg",
+  "credit": "NASA / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Cloudscape_Over_the_Philippine_Sea.jpg",
+  "title": "Cloudscape Over the Philippine Sea.jpg"
+ },
+ "fedbuilding": {
+  "src": "photos/flash/fedbuilding.jpg",
+  "credit": "Federalreserve / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "title": "Eccles Building (26088200676).jpg"
+ },
+ "rome": {
+  "src": "photos/flash/rome.jpg",
+  "credit": "Nicholas Hartmann / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg",
+  "title": "Rome Colosseum exterior 2.jpg"
+ },
+ "manila": {
+  "src": "photos/flash/manila.jpg",
+  "credit": "Red marquis / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Makati_at_night.jpg",
+  "title": "Skyline of Makati at night.jpg"
+ },
+ "gigatexas": {
+  "src": "photos/flash/gigatexas.jpg",
+  "credit": "Larry D. Moore / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg",
+  "title": "Gigafactory Texas Building 1 June 2022.jpg"
+ },
+ "mercosur": {
+  "src": "photos/flash/mercosur.jpg",
+  "credit": "Vince Alongi from Delta, B.C., Canada / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Montevideo_skyline_(418129660).jpg",
+  "title": "Montevideo skyline (418129660).jpg"
+ },
+ "cairo": {
+  "src": "photos/flash/cairo.jpg",
+  "credit": "Vyacheslav Argenberg / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Nile_River,_Egypt.jpg",
+  "title": "Cairo skyline, Nile River, Egypt.jpg"
+ },
+ "brasilia": {
+  "src": "photos/flash/brasilia.jpg",
+  "credit": "Eurico Zimbres / Wikimedia Commons, CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg",
+  "title": "Brazilian National Congress.jpg"
+ },
+ "yasmarina": {
+  "src": "photos/flash/yasmarina.jpg",
+  "credit": "TravelPhotosNL / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg",
+  "title": "North Grandstand at the Yas Marina circuit in Abu Dhabi.jpg"
+ },
+ "cbn": {
+  "src": "photos/flash/cbn.jpg",
+  "credit": "chippla at English Wikipedia / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_bank_nigeria.jpg",
+  "title": "Central bank nigeria.jpg"
+ },
+ "nobel": {
+  "src": "photos/flash/nobel.jpg",
+  "credit": "Images George Rex / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nobels_Fredssenter_%E2%80%93_Nobel_Peace_Center.jpg",
+  "title": "Nobels Fredssenter – Nobel Peace Center.jpg"
+ },
+ "ukcampus": {
+  "src": "photos/flash/ukcampus.jpg",
+  "credit": "ET72 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woolton_Hall,_University_of_Manchester,_Main_Building_and_Quad.jpg",
+  "title": "Woolton Hall, University of Manchester, Main Building and Quad.jpg"
+ },
+ "greathall": {
+  "src": "photos/flash/greathall.jpg",
+  "credit": "Philip Nalangan / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg",
+  "title": "Great Hall of the People Beijing China.jpg"
+ },
+ "zellige": {
+  "src": "photos/flash/zellige.jpg",
+  "credit": "Jadcooper / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zellige_loose_tile_shapes.jpg",
+  "title": "Zellige loose tile shapes.jpg"
+ },
+ "vatican": {
+  "src": "photos/flash/vatican.jpg",
+  "credit": "Modussiccandi / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Basilica_fa%C3%A7ade.jpg",
+  "title": "St Peter's Basilica façade.jpg"
+ },
+ "stethoscope": {
+  "src": "photos/flash/stethoscope.jpg",
+  "credit": "Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg",
+  "title": "2023 Stetoskop.jpg"
+ },
+ "abuja": {
+  "src": "photos/flash/abuja.jpg",
+  "credit": "Mr Trinity001 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abuja_City_Gate_07.jpg",
+  "title": "Abuja City Gate 07.jpg"
+ },
+ "istanbul": {
+  "src": "photos/flash/istanbul.jpg",
+  "credit": "SegLig / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Istanbul_skyline_01.jpg",
+  "title": "Istanbul skyline 01.jpg"
+ },
+ "mexicocity": {
+  "src": "photos/flash/mexicocity.jpg",
+  "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional_from_NE_corner_of_Zocalo,_Mexico_City.jpg",
+  "title": "Palacio Nacional from NE corner of Zocalo, Mexico City.jpg"
+ },
+ "jakarta": {
+  "src": "photos/flash/jakarta.jpg",
+  "credit": "Gunawan Kartapranata / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jakarta_Panorama.jpg",
+  "title": "Jakarta Panorama.jpg"
+ },
+ "hongkong": {
+  "src": "photos/flash/hongkong.jpg",
+  "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg",
+  "title": "Victoria Harbour skyscrapers, Hong Kong"
+ },
+ "unsc": {
+  "src": "photos/flash/unsc.jpg",
+  "credit": "Jdforrester / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
+  "title": "United Nations Security Council chamber, New York"
+ },
+ "paris": {
+  "src": "photos/flash/paris.jpg",
+  "credit": "Diliff, edited by Fir0002 / Wikimedia Commons, CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Champ_de_Mars_from_the_Eiffel_Tower_-_July_2006_edit.jpg",
+  "title": "View over Paris from the Eiffel Tower"
+ },
+ "seoul": {
+  "src": "photos/flash/seoul.jpg",
+  "credit": "USAGI_POST / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Han_River_Seoul_skyline_Pixabay_1214950.jpg",
+  "title": "Seoul skyline from the Han River"
+ },
+ "pentagon": {
+  "src": "photos/flash/pentagon.jpg",
+  "credit": "DoD photo by Master Sgt. Ken Hammond, U.S. Air Force / Wikimedia Commons, public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Pentagon_US_Department_of_Defense_building.jpg",
+  "title": "The Pentagon, Arlington, Virginia"
+ },
+ "tokyo": {
+  "src": "photos/flash/tokyo.jpg",
+  "credit": "Ajay Suresh / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinjuku_Skyline_(40791984045).jpg",
+  "title": "Shinjuku skyline, Tokyo"
+ },
+ "kirkuk": {
+  "src": "photos/flash/kirkuk.jpg",
+  "credit": "Enasiqph / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirkuk_Citadel_on_a_high_hill_in_the_city_center,kirkuk.jpg",
+  "title": "Aerial view of the Kirkuk citadel"
+ },
+ "moscow": {
+  "src": "photos/flash/moscow.jpg",
+  "credit": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Views_of_Moscow_Kremlin_from_Red_Square,_2006_(01).jpg",
+  "title": "The Kremlin seen from Red Square, Moscow"
+ },
+ "addis": {
+  "src": "photos/flash/addis.jpg",
+  "credit": "Jean Rebiffé / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_rising_city,_Addis_Ababa_-_Flickr_-_jeanotr.jpg",
+  "title": "Addis Ababa at sunset"
+ },
+ "nairobi": {
+  "src": "photos/flash/nairobi.jpg",
+  "credit": "Clinton Nyabuto / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nairobi_city_skyline_at_dawn_2025.jpg",
+  "title": "Nairobi city skyline at dawn"
+ },
+ "dc-courthouse": {
+  "src": "photos/flash/dc-courthouse.jpg",
+  "credit": "AgnosticPreachersKid / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_Federal_Courthouse,_DC.jpg",
+  "title": "E. Barrett Prettyman United States Court House"
+ },
+ "bogota": {
+  "src": "photos/flash/bogota.jpg",
+  "credit": "Mataytay2008 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bogota_city_skyline_at_night_seen_from_the_Monseratte_sanctuary.png",
+  "title": "Bogota city skyline at night seen from the Monserrate sanctuary"
+ },
+ "muscat": {
+  "src": "photos/flash/muscat.jpg",
+  "credit": "Domenico Convertini / Wikimedia Commons, CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Muscat_City_View,_Muscat,_Oman3.jpg",
+  "title": "Old Muscat city view"
+ },
+ "fujairah": {
+  "src": "photos/flash/fujairah.jpg",
+  "credit": "Jpbowen / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oil_tanks,_Fujairah_Port.jpg",
+  "title": "Oil tanks at Fujairah Port"
+ }
+}
