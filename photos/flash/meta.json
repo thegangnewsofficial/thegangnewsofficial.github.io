@@ -1184,5 +1184,11 @@
   "credit": "Fjmustak / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Manger_square_on_Christmas.jpg",
   "title": "Manger Square, Bethlehem, on Christmas"
+ },
+ "baalbek": {
+  "src": "photos/flash/baalbek.jpg",
+  "credit": "Vyacheslav Argenberg / Wikimedia Commons, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Temple_of_Jupiter_in_Baalbek.jpg",
+  "title": "Temple of Jupiter in Baalbek"
  }
 }
