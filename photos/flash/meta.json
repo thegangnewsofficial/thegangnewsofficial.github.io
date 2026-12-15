@@ -1274,5 +1274,11 @@
   "credit": "Pat Guiney / Wikimedia Commons, CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg",
   "title": "JFK airport control tower"
+ },
+ "sydney": {
+  "src": "photos/flash/sydney.jpg",
+  "credit": "Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Sydney_Central_Business_District_from_Sydney_Harbour_Bridge,_2026,_01.jpg",
+  "title": "Sydney CBD skyline"
  }
 }
