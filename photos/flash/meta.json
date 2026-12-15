@@ -1268,5 +1268,11 @@
   "credit": "Diego Delso / Wikimedia Commons, CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Amman_Citadel,_Jordan4.jpg",
   "title": "View of the Amman Citadel, Jordan"
+ },
+ "jfk": {
+  "src": "photos/flash/jfk.jpg",
+  "credit": "Pat Guiney / Wikimedia Commons, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg",
+  "title": "JFK airport control tower"
  }
 }
