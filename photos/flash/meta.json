@@ -1250,5 +1250,11 @@
   "credit": "FalkoMD / Wikimedia Commons, CC BY-SA 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
   "title": "Landtag of Saxony-Anhalt in Magdeburg"
+ },
+ "kiyomizu": {
+  "src": "photos/flash/kiyomizu.jpg",
+  "credit": "WorldContributor / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pagoda_of_the_Kiyomizu-dera_temple_with_a_sight_on_Kyoto,_Japan.jpg",
+  "title": "Pagoda of Kiyomizu-dera with a view over Kyoto"
  }
 }
