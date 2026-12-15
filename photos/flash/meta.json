@@ -1256,5 +1256,11 @@
   "credit": "WorldContributor / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Pagoda_of_the_Kiyomizu-dera_temple_with_a_sight_on_Kyoto,_Japan.jpg",
   "title": "Pagoda of Kiyomizu-dera with a view over Kyoto"
+ },
+ "hanoi2": {
+  "src": "photos/flash/hanoi2.jpg",
+  "credit": "Daderot / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoan_Kiem_Lake_-_Hanoi,_Vietnam_-_DSC03687.JPG",
+  "title": "Hoan Kiem Lake, Hanoi"
  }
 }
