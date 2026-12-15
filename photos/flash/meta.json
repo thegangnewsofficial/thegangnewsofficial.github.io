@@ -1232,5 +1232,11 @@
   "credit": "Jan Engelhardt / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Skyline_-_01.jpg",
   "title": "Pyongyang skyline over the Taedong River"
+ },
+ "haneda": {
+  "src": "photos/flash/haneda.jpg",
+  "credit": "Syced / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Views_of_Haneda_airport_near_Terminal_3.jpg",
+  "title": "Haneda Airport near Terminal 3, Tokyo"
  }
 }
