@@ -1280,5 +1280,11 @@
   "credit": "Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Sydney_Central_Business_District_from_Sydney_Harbour_Bridge,_2026,_01.jpg",
   "title": "Sydney CBD skyline"
+ },
+ "xingu": {
+  "src": "photos/flash/xingu.jpg",
+  "credit": "MODIS Land Rapid Response Team, NASA / Wikimedia Commons, public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Xingu_Indigenous_Park_in_Mato_Grasso_(MODIS_2020-07-13).jpg",
+  "title": "Xingu Indigenous Park, Mato Grosso, satellite view"
  }
 }
