@@ -205,4 +205,51 @@ sm = ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.
       ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>' % (u, d) for u, d in urls) + '</urlset>')
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
 
+# ---- backfill: stories that have rotated off the homepage -----------------
+if '--backfill' in sys.argv:
+    heads = set(by_head)
+    commits = subprocess.run(['git', 'log', '--reverse', '--format=%H', '--since=2026-12-01', '--', 'index.html'],
+                             cwd=ROOT, capture_output=True, text=True, timeout=180).stdout.split()
+    added = 0
+    for c in reversed(commits):
+        try:
+            content = subprocess.run(['git', 'show', c + ':index.html'], cwd=ROOT,
+                                     capture_output=True, text=True, timeout=60).stdout
+            cdate = subprocess.run(['git', 'show', '-s', '--format=%aI', c], cwd=ROOT,
+                                   capture_output=True, text=True, timeout=60).stdout.strip()
+        except Exception:
+            continue
+        for m in re.finditer(r'<article class="story">(.*?)</article>', content, re.S):
+            blk = m.group(1)
+            try:
+                h3m = re.search(r'<h3>(.*?)</h3>', blk, re.S)
+                head = strip(h3m.group(1))
+                if not head or head in heads:
+                    continue
+                img = re.search(r'<img src="([^"]+)"', blk).group(1)
+                alt = re.search(r'alt="([^"]*)"', blk).group(1)
+                sec = strip(re.search(r'<div class="sec">(.*?)</div>', blk, re.S).group(1))
+                capm = re.search(r'<p class="cap">(.*?)</p>', blk, re.S)
+                ps = re.findall(r'<p(?: class="([^"]*)")?>(.*?)</p>', blk, re.S)
+                srcs = next((cc for kk, cc in ps if cc.strip().startswith('Sources')), '')
+                bodyp = next((cc for kk, cc in ps if kk == '' and not cc.strip().startswith('Sources')), '')
+                if not bodyp or not srcs:
+                    continue
+            except Exception:
+                continue
+            slug = slugify(head, cdate[:10])
+            n = 2
+            while os.path.exists(os.path.join(STORDIR, slug + '.html')):
+                if head in [strip(re.search(r'<h3>(.*?)</h3>', open(os.path.join(STORDIR, slug + '.html'), encoding='utf-8').read(), re.S).group(1))]:
+                    break
+                slug = slugify(head, cdate[:10]) + '-%d' % n
+                n += 1
+            fp = os.path.join(STORDIR, slug + '.html')
+            if not os.path.exists(fp):
+                open(fp, 'w', encoding='utf-8').write(
+                    page(slug, head, sec, img, alt, capm.group(1) if capm else '', bodyp, srcs, cdate))
+                added += 1
+            heads.add(head)
+    print('backfilled %d historical story pages' % added)
+
 print('story pages: %d, sitemap urls: %d, hero slug: %s' % (len([f for f in os.listdir(STORDIR) if f.endswith('.html')]), len(urls), hero_slug))
