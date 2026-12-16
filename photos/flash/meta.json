@@ -1352,5 +1352,11 @@
   "credit": "Alex Proimos from Sydney, Australia / Wikimedia Commons, CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Fishing_boats_in_the_Port_of_Algeciras.jpg",
   "title": "File:Fishing boats in the Port of Algeciras.jpg"
+ },
+ "suez-canal": {
+  "src": "photos/suez-canal.jpg",
+  "credit": "NASA / Wikimedia Commons, public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
+  "title": "File:Ever Given in Suez Canal viewed from ISS.jpg"
  }
 }
