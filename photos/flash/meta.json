@@ -1454,5 +1454,11 @@
   "credit": "Bertrand SOUBEYRAND / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
   "title": "Tanger Med port"
+ },
+ "tunis": {
+  "src": "photos/flash/tunis.jpg",
+  "credit": "Silar / Wikimedia Commons, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:01996_Avenue_Habib_Bourguiba_of_Tunis.jpg",
+  "title": "Avenue Habib Bourguiba, Tunis"
  }
 }
