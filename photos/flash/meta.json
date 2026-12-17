@@ -1466,5 +1466,11 @@
   "credit": "Fletcher / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Reagan_National_Airport_from_Taxiway.jpg",
   "title": "Reagan National Airport from taxiway"
+ },
+ "reichstag": {
+  "src": "photos/flash/reichstag.jpg",
+  "credit": "Jürgen Matern / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg",
+  "title": "Reichstag building, Berlin"
  }
 }
