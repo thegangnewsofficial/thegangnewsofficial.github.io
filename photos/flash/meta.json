@@ -1478,5 +1478,11 @@
   "credit": "Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Grand_Prismatic_Spring_--_2022_--_2514.jpg",
   "title": "Grand Prismatic Spring in Yellowstone National Park"
+ },
+ "solar-roof": {
+  "src": "photos/flash/solar-roof.jpg",
+  "credit": "Asurnipal / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dornbirn-Rhombergs_Fabrik-photovoltaic_systems-01ASD.jpg",
+  "title": "Photovoltaic panels on a factory roof in Dornbirn, Austria"
  }
 }
