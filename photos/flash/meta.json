@@ -1430,5 +1430,11 @@
   "credit": "Another one of my pictures / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Hôtel_des_Invalides_-_20150801_16h09_(10630).jpg",
   "title": "Hôtel des Invalides, Paris"
+ },
+ "kinshasa": {
+  "src": "photos/flash/kinshasa.jpg",
+  "credit": "ByaduniaEspoir / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Gombe,_Kinshasa,_RDC.jpg",
+  "title": "La Gombe, Kinshasa, RDC"
  }
 }
