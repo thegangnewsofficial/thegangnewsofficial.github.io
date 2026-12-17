@@ -1424,5 +1424,11 @@
   "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Israeli_settlement_near_Jericho,_West_Bank.jpg",
   "title": "Israeli settlement near Jericho, West Bank"
+ },
+ "invalides": {
+  "src": "photos/flash/invalides.jpg",
+  "credit": "Another one of my pictures / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hôtel_des_Invalides_-_20150801_16h09_(10630).jpg",
+  "title": "Hôtel des Invalides, Paris"
  }
 }
