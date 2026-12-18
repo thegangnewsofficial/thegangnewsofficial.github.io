@@ -1520,5 +1520,11 @@
   "credit": "Martin David / Wikimedia Commons, CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Train_stopping_at_a_New_York_subway_station_(Unsplash).jpg",
   "title": "Train stopping at a New York subway station"
+ },
+ "downing-street": {
+  "src": "photos/flash/downing-street.jpg",
+  "credit": "UK Government / Wikimedia Commons, Open Government Licence v3",
+  "page": "https://commons.wikimedia.org/wiki/File:10_Downing_Street_Door_2020.jpg",
+  "title": "10 Downing Street Door 2020"
  }
 }
