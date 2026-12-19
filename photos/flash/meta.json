@@ -1562,5 +1562,11 @@
   "credit": "Ipisking / Wikimedia Commons, CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Malabo_a_13-oct-01.jpg",
   "title": "Malabo, Equatorial Guinea"
+ },
+ "berlin": {
+  "src": "photos/berlin.jpg",
+  "credit": "Thomas Wolf / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+  "title": "Brandenburg Gate, Berlin"
  }
 }
