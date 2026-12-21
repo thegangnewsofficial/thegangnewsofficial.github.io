@@ -31,6 +31,114 @@ def slugify(headline, date):
     return '%s-%s' % (date, base)
 
 
+# ---- stable, unique slugs -------------------------------------------------
+# Every story gets a permanent slug the first time it is published. Arabic-only
+# headlines have no Latin characters, so they are transliterated (or given an
+# explicit English key in SLUG_KEYS) instead of collapsing to a bare "story".
+# _tools/slugs.json remembers headline -> slug forever, so a slug never moves.
+SLUGFILE = os.path.join(ROOT, '_tools', 'slugs.json')
+
+SLUG_KEYS = [
+    ('صدام حفتر', 'libya-haftar-succession'),
+]
+
+AR2LAT = {
+    'ا': 'a', 'أ': 'a', 'إ': 'i', 'آ': 'a', 'ب': 'b', 'ت': 't', 'ث': 'th',
+    'ج': 'j', 'ح': 'h', 'خ': 'kh', 'د': 'd', 'ذ': 'dh', 'ر': 'r', 'ز': 'z',
+    'س': 's', 'ش': 'sh', 'ص': 's', 'ض': 'd', 'ط': 't', 'ظ': 'z', 'ع': 'a',
+    'غ': 'gh', 'ف': 'f', 'ق': 'q', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n',
+    'ه': 'h', 'و': 'w', 'ي': 'y', 'ى': 'a', 'ة': 'a', 'ء': '', 'ئ': 'y',
+    'ؤ': 'w', 'ً': '', 'ٌ': '', 'ٍ': '', 'َ': 'a', 'ُ': 'u', 'ِ': 'i',
+    'ّ': '', 'ْ': '',
+}
+
+
+def translit(text):
+    out = []
+    for ch in text:
+        if ch in AR2LAT:
+            out.append(AR2LAT[ch])
+        elif ch.isascii():
+            out.append(ch)
+        else:
+            out.append('-')
+    base = ''.join(out).lower()
+    base = re.sub(r'[^a-z0-9]+', '-', base).strip('-')
+    words = [w for w in base.split('-') if w]
+    return '-'.join(words[:6])
+
+
+def load_registry():
+    try:
+        with open(SLUGFILE, encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_registry(reg):
+    os.makedirs(os.path.dirname(SLUGFILE), exist_ok=True)
+    with open(SLUGFILE, 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def backfill_registry(reg):
+    """Existing pages keep the slug they already have."""
+    for f in os.listdir(STORDIR):
+        if not f.endswith('.html'):
+            continue
+        slug = f[:-5]
+        try:
+            page_src = open(os.path.join(STORDIR, f), encoding='utf-8').read()
+        except Exception:
+            continue
+        m = re.search(r'<h3>(.*?)</h3>', page_src, re.S)
+        if not m:
+            continue
+        head = strip(m.group(1))
+        if head and head not in reg:
+            reg[head] = slug
+    return reg
+
+
+def page_headline(slug):
+    p = os.path.join(STORDIR, slug + '.html')
+    if not os.path.exists(p):
+        return None
+    m = re.search(r'<h3>(.*?)</h3>', open(p, encoding='utf-8').read(), re.S)
+    return strip(m.group(1)) if m else ''
+
+
+def make_slug(head, date, reg, used):
+    """Unique, permanent slug for a headline. Refuses to reuse a path that
+    already belongs to a different story."""
+    if head in reg:
+        slug = reg[head]
+        for other, other_slug in reg.items():
+            if other != head and other_slug == slug:
+                sys.exit('REFUSING: slug %s is recorded for two headlines (%r and %r). '
+                         'Fix _tools/slugs.json.' % (slug, other, head))
+        existing = page_headline(slug)
+        if existing is not None and existing != head:
+            sys.exit('REFUSING: %s.html already holds a different story (%r). '
+                     'Pick a new slug for %r in _tools/slugs.json.' % (slug, existing, head))
+        return slug
+    key = ''
+    for frag, k in SLUG_KEYS:
+        if frag in head:
+            key = k
+            break
+    if not key:
+        key = translit(head) or 'story'
+    slug = '%s-%s' % (date, key)
+    existing = page_headline(slug)
+    if slug in used or (existing is not None and existing != head):
+        sys.exit('REFUSING: slug %s is already taken by %r. Add an English key for %r '
+                 'to SLUG_KEYS in _tools/perm.py.' % (slug, existing, head))
+    reg[head] = slug
+    return slug
+
+
 def git_date(headline, needle=None):
     """First commit that added this story to index.html (match on its unique photo filename)."""
     try:
@@ -115,15 +223,14 @@ for m in re.finditer(r'<article class="story">(.*?)</article>', s, re.S):
 
 # ---- write story pages ----------------------------------------------------
 by_head = {}
+REG = backfill_registry(load_registry())
+save_registry(REG)
 for a in arts:
     d = a['date'][:10]
-    slug = slugify(a['head'], d)
-    n = 2
-    while slug in by_head.values() and by_head.get(a['head']) != slug:
-        slug = slugify(a['head'], d) + '-%d' % n
-        n += 1
+    slug = make_slug(a['head'], d, REG, set(by_head.values()))
     a['slug'] = slug
     by_head[a['head']] = slug
+    save_registry(REG)
     p = os.path.join(STORDIR, slug + '.html')
     out = page(slug, a['head'], a['sec'], a['img'], a['alt'], a['cap'], a['body'], a['srcs'], a['date'])
     if (not os.path.exists(p)) or open(p, encoding='utf-8').read() != out:
@@ -152,8 +259,9 @@ if hm:
                 d = d.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=2)))
             except Exception:
                 pass
-        hero_slug = slugify(hhead, d.strftime('%Y-%m-%d'))
+        hero_slug = make_slug(hhead, d.strftime('%Y-%m-%d'), REG, set(by_head.values()))
         by_head[hhead] = hero_slug
+        save_registry(REG)
         open(os.path.join(STORDIR, hero_slug + '.html'), 'w', encoding='utf-8').write(
             page(hero_slug, hhead, 'Top story', himg, halt, hcap, hbody, hsrcs, d.isoformat(timespec='seconds')))
 
@@ -237,13 +345,8 @@ if '--backfill' in sys.argv:
                     continue
             except Exception:
                 continue
-            slug = slugify(head, cdate[:10])
+            slug = make_slug(head, cdate[:10], REG, set(by_head.values()))
             n = 2
-            while os.path.exists(os.path.join(STORDIR, slug + '.html')):
-                if head in [strip(re.search(r'<h3>(.*?)</h3>', open(os.path.join(STORDIR, slug + '.html'), encoding='utf-8').read(), re.S).group(1))]:
-                    break
-                slug = slugify(head, cdate[:10]) + '-%d' % n
-                n += 1
             fp = os.path.join(STORDIR, slug + '.html')
             if not os.path.exists(fp):
                 open(fp, 'w', encoding='utf-8').write(
