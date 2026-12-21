@@ -40,6 +40,7 @@ SLUGFILE = os.path.join(ROOT, '_tools', 'slugs.json')
 
 SLUG_KEYS = [
     ('صدام حفتر', 'libya-haftar-succession'),
+    ('هرمز', 'hormuz-two-ships-struck'),
 ]
 
 AR2LAT = {
