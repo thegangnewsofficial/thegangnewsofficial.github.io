@@ -251,7 +251,8 @@ if hm:
         hcap = hcap.group(1) if hcap else ''
         ps = re.findall(r'<p(?: class="[^"]*")?>(.*?)</p>', hb, re.S)
         hsrcs = next((p for p in ps if p.strip().startswith('Sources')), '')
-        hbody = next((p for p in ps if p is not hsrcs and not p.strip().startswith('Sources')), '')
+        hbody = next((p for p in ps if p is not hsrcs and not p.strip().startswith('Sources')
+                      and not re.match(r'^\d{2} [A-Za-z]{3} \d{4}, \d{2}:\d{2} Cairo$', strip(p))), '')
         ft = re.search(r'<p class="ft"[^>]*>(.*?)</p>', hb, re.S)
         d = datetime.datetime.now().astimezone()
         if ft:
