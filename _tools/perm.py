@@ -217,8 +217,10 @@ for m in re.finditer(r'<article class="story">(.*?)</article>', s, re.S):
     cap = cap.group(1) if cap else ''
     body = re.search(r'<p>(?!<p class="cap")', blk)
     ps = re.findall(r'<p(?: class="([^"]*)")?>(.*?)</p>', blk, re.S)
-    srcs = next((c for k, c in ps if c.strip().startswith('Sources')), '')
-    bodyp = next((c for k, c in ps if k == '' and not c.strip().startswith('Sources')), '')
+    srcs = next((c for k, c in ps if strip(c).startswith(('Sources', 'المصادر'))), '')
+    _cands = [c for k, c in ps if (k or '') == '' and len(strip(c)) > 150
+              and not re.match(r'^\d{2} [A-Za-z]{3} \d{4}, \d{2}:\d{2} Cairo$', strip(c))]
+    bodyp = max(_cands, key=lambda c: len(strip(c))) if _cands else ''
     arts.append(dict(block=blk, img=img, alt=alt, sec=sec, head=head, cap=cap,
                      body=bodyp, srcs=srcs, h3=h3m.group(1), date=git_date(head, (bodyp or head)[:90])))
 
@@ -232,8 +234,15 @@ for a in arts:
     a['slug'] = slug
     by_head[a['head']] = slug
     save_registry(REG)
+    if len(strip(a['body'])) < 200:
+        sys.exit('BUILD FAILED: story %r would publish a %d-character body (need 200+). '
+                 'Fix the card in index.html before building.' % (a['head'], len(strip(a['body']))))
+    if len(strip(a['srcs'])) < 10:
+        sys.exit('BUILD FAILED: story %r would publish with no sources line.' % (a['head'],))
     p = os.path.join(STORDIR, slug + '.html')
     out = page(slug, a['head'], a['sec'], a['img'], a['alt'], a['cap'], a['body'], a['srcs'], a['date'])
+    if '<p></p>' in out or len(strip(a['body'])) < 200:
+        sys.exit('BUILD FAILED: refusing to write an empty article body for %r' % (a['head'],))
     if (not os.path.exists(p)) or open(p, encoding='utf-8').read() != out:
         open(p, 'w', encoding='utf-8').write(out)
 
@@ -261,6 +270,10 @@ if hm:
                 d = d.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=2)))
             except Exception:
                 pass
+        if len(strip(hbody)) < 200:
+            sys.exit('BUILD FAILED: top story %r would publish a %d-character body.' % (hhead, len(strip(hbody))))
+        if len(strip(hsrcs)) < 10:
+            sys.exit('BUILD FAILED: top story %r would publish with no sources line.' % (hhead,))
         hero_slug = make_slug(hhead, d.strftime('%Y-%m-%d'), REG, set(by_head.values()))
         by_head[hhead] = hero_slug
         save_registry(REG)
