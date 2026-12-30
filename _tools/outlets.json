@@ -94,8 +94,7 @@
   "www.arabnews.pk"
  ],
  "عرب نيوز": [
-  "www.arabnews.com",
-  "www.arabnews.pk"
+  "www.arabnews.com"
  ],
  "عرب نيوز (رويترز)": [
   "www.arabnews.com",
@@ -548,5 +547,8 @@
  ],
  "الأمم المتحدة": [
   "press.un.org"
+ ],
+ "الغارديان": [
+  "www.theguardian.com"
  ]
 }
