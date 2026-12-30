@@ -13,6 +13,8 @@ for m in re.finditer(r'<p class="src"[^>]*>(.*?)</p>', h, re.S):
     if len(pairs)<2: bad.append(('too few sources', m.group(1)[:120]))
     for url,label in pairs:
         lab=norm(label); host=urlsplit(url).hostname or ''
+        if urlsplit(url).path in ('','/'):
+            bad.append(('bare homepage link, not an article', url)); continue
         allowed=outlets.get(lab)
         if allowed is None: unmapped.add(lab); continue
         if host not in allowed: bad.append((f'{lab} -> {host} (expected {allowed})', url))
