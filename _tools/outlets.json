@@ -259,8 +259,7 @@
   "www.ndtv.com"
  ],
  "ABC News": [
-  "abcnews.com",
-  "abcnews.go.com"
+  "abcnews.com"
  ],
  "Iran International": [
   "www.iranintl.com"
@@ -534,5 +533,8 @@
  ],
  "القدس العربي": [
   "alquds.com"
+ ],
+ "New York Attorney General": [
+  "ag.ny.gov"
  ]
 }
