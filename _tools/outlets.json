@@ -1,0 +1,331 @@
+{
+ "BBC": [
+  "www.bbc.com",
+  "bbc.com",
+  "www.bbc.co.uk",
+  "bbc.co.uk"
+ ],
+ "BBC News": [
+  "www.bbc.com",
+  "bbc.com",
+  "www.bbc.co.uk",
+  "bbc.co.uk"
+ ],
+ "BBC Arabic": [
+  "www.bbc.com",
+  "www.bbc.co.uk"
+ ],
+ "بي بي سي": [
+  "www.bbc.com",
+  "www.bbc.co.uk"
+ ],
+ "بي بي سي عربي": [
+  "www.bbc.com",
+  "www.bbc.co.uk"
+ ],
+ "Al Jazeera": [
+  "www.aljazeera.com",
+  "aljazeera.com",
+  "www.aljazeera.net"
+ ],
+ "الجزيرة": [
+  "www.aljazeera.com",
+  "www.aljazeera.net"
+ ],
+ "الجزيرة نت": [
+  "www.aljazeera.net",
+  "www.aljazeera.com"
+ ],
+ "Anadolu Agency": [
+  "aa.com.tr",
+  "www.aa.com.tr",
+  "m.aa.com.tr"
+ ],
+ "الأناضول": [
+  "aa.com.tr",
+  "www.aa.com.tr",
+  "m.aa.com.tr"
+ ],
+ "AP": [
+  "apnews.com",
+  "www.apnews.com"
+ ],
+ "Associated Press": [
+  "apnews.com",
+  "www.apnews.com"
+ ],
+ "The Guardian": [
+  "www.theguardian.com",
+  "theguardian.com"
+ ],
+ "Reuters": [
+  "www.reuters.com",
+  "reuters.com",
+  "www.thestar.com.my"
+ ],
+ "CNN": [
+  "www.cnn.com",
+  "edition.cnn.com",
+  "abcnews.com"
+ ],
+ "CNN بالعربية": [
+  "arabic.cnn.com"
+ ],
+ "سي إن إن عربية": [
+  "arabic.cnn.com"
+ ],
+ "CNBC": [
+  "www.cnbc.com"
+ ],
+ "CNA": [
+  "www.channelnewsasia.com"
+ ],
+ "DW": [
+  "www.dw.com"
+ ],
+ "France 24": [
+  "www.france24.com"
+ ],
+ "فرانس 24": [
+  "www.france24.com"
+ ],
+ "Sky News Arabia": [
+  "www.skynewsarabia.com"
+ ],
+ "سكاي نيوز عربية": [
+  "www.skynewsarabia.com"
+ ],
+ "Arab News": [
+  "www.arabnews.com",
+  "www.arabnews.pk"
+ ],
+ "عرب نيوز": [
+  "www.arabnews.com",
+  "www.arabnews.pk"
+ ],
+ "عرب نيوز (رويترز)": [
+  "www.arabnews.com",
+  "www.arabnews.pk"
+ ],
+ "Arab News (Reuters)": [
+  "www.arabnews.com",
+  "www.arabnews.pk"
+ ],
+ "Al Arabiya": [
+  "english.alarabiya.net",
+  "www.alarabiya.net"
+ ],
+ "العربية": [
+  "english.alarabiya.net",
+  "www.alarabiya.net"
+ ],
+ "APP": [
+  "www.app.com.pk"
+ ],
+ "وكالة الأنباء الباكستانية": [
+  "www.app.com.pk"
+ ],
+ "WAM": [
+  "www.wam.ae"
+ ],
+ "وام": [
+  "www.wam.ae"
+ ],
+ "SPA": [
+  "www.spa.gov.sa"
+ ],
+ "وكالة الأنباء السعودية": [
+  "www.spa.gov.sa"
+ ],
+ "Safa": [
+  "safa.ps"
+ ],
+ "صفا": [
+  "safa.ps"
+ ],
+ "وكالة صفا": [
+  "safa.ps"
+ ],
+ "WAFA": [
+  "english.wafa.ps",
+  "www.wafa.ps"
+ ],
+ "وفا": [
+  "english.wafa.ps",
+  "www.wafa.ps"
+ ],
+ "Maspero": [
+  "www.maspero.eg"
+ ],
+ "ماسبيرو": [
+  "www.maspero.eg"
+ ],
+ "SIS": [
+  "sis.gov.eg"
+ ],
+ "هيئة الاستعلامات": [
+  "sis.gov.eg"
+ ],
+ "Al Mal": [
+  "almalnews.com"
+ ],
+ "جريدة المال": [
+  "almalnews.com"
+ ],
+ "Youm7": [
+  "www.youm7.com"
+ ],
+ "اليوم السابع": [
+  "www.youm7.com"
+ ],
+ "Al Masry Al Youm": [
+  "www.almasryalyoum.com"
+ ],
+ "المصري اليوم": [
+  "www.almasryalyoum.com"
+ ],
+ "El Balad": [
+  "www.elbalad.news"
+ ],
+ "PNN": [
+  "pnn.ps"
+ ],
+ "Kyiv Independent": [
+  "kyivindependent.com"
+ ],
+ "Ukrainska Pravda": [
+  "www.pravda.com.ua",
+  "www.pravda.ua",
+  "pravda.com.ua"
+ ],
+ "Le Monde (AFP)": [
+  "www.lemonde.fr"
+ ],
+ "Interfax-Ukraine": [
+  "en.interfax.com.ua"
+ ],
+ "NPR": [
+  "www.npr.org"
+ ],
+ "Variety": [
+  "variety.com"
+ ],
+ "NBC News": [
+  "www.nbcnews.com"
+ ],
+ "The Verge": [
+  "www.theverge.com"
+ ],
+ "Yonhap": [
+  "en.yna.co.kr"
+ ],
+ "HRT": [
+  "vijesti.hrt.hr"
+ ],
+ "24sata": [
+  "www.24sata.hr"
+ ],
+ "eKathimerini": [
+  "www.ekathimerini.com"
+ ],
+ "CNN Greece": [
+  "www.cnn.gr"
+ ],
+ "Dawn": [
+  "www.dawn.com"
+ ],
+ "Tehran Times": [
+  "www.tehrantimes.com"
+ ],
+ "Rudaw": [
+  "www.rudaw.net"
+ ],
+ "The Hill": [
+  "thehill.com"
+ ],
+ "CBS News": [
+  "www.cbsnews.com"
+ ],
+ "POLITICO": [
+  "www.politico.com"
+ ],
+ "Egypt Independent": [
+  "www.egyptindependent.com"
+ ],
+ "CNN via Egypt Independent": [
+  "www.egyptindependent.com"
+ ],
+ "Honolulu Star-Advertiser": [
+  "www.staradvertiser.com"
+ ],
+ "Big Island Now": [
+  "bigislandnow.com"
+ ],
+ "The Star": [
+  "www.thestar.com.my"
+ ],
+ "NDTV": [
+  "www.ndtv.com"
+ ],
+ "ABC News": [
+  "abcnews.com",
+  "abcnews.go.com"
+ ],
+ "Iran International": [
+  "www.iranintl.com"
+ ],
+ "Asharq Al-Awsat": [
+  "aawsat.com",
+  "english.aawsat.com"
+ ],
+ "Okaz": [
+  "www.okaz.com.sa"
+ ],
+ "Independent Arabia": [
+  "www.independentarabia.com"
+ ],
+ "Times of Israel": [
+  "www.timesofisrael.com"
+ ],
+ "JPost": [
+  "www.jpost.com"
+ ],
+ "DOJ": [
+  "www.justice.gov"
+ ],
+ "BBC cqvggpd4z5dvo": [
+  "www.bbc.com"
+ ],
+ "Business Standard": [
+  "www.business-standard.com"
+ ],
+ "The Peninsula": [
+  "thepeninsulaqatar.com"
+ ],
+ "European Commission": [
+  "ec.europa.eu",
+  "commission.europa.eu"
+ ],
+ "VolcanoDiscovery": [
+  "www.volcanodiscovery.com"
+ ],
+ "Washington Examiner": [
+  "www.washingtonexaminer.com"
+ ],
+ "Safa 428004": [
+  "safa.ps"
+ ],
+ "UNHCR": [
+  "www.unhcr.org"
+ ],
+ "UN News": [
+  "news.un.org"
+ ],
+ "Ukrinform": [
+  "www.ukrinform.net",
+  "www.ukrinform.ua"
+ ],
+ "Al Bayan (Reuters)": [
+  "www.albayan.ae"
+ ]
+}
