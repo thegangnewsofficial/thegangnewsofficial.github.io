@@ -190,9 +190,7 @@
   "kyivindependent.com"
  ],
  "Ukrainska Pravda": [
-  "www.pravda.com.ua",
-  "www.pravda.ua",
-  "pravda.com.ua"
+  "www.pravda.com.ua"
  ],
  "Le Monde (AFP)": [
   "www.lemonde.fr"
@@ -516,5 +514,8 @@
  ],
  "BNamericas": [
   "www.bnamericas.com"
+ ],
+ "The Independent": [
+  "www.independent.co.uk"
  ]
 }
