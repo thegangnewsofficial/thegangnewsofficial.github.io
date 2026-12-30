@@ -1,7 +1,7 @@
 import re, html
 IDX='/downloads/gh-site/index.html'; APP='/downloads/gn3/src/App.tsx'
 s=open(IDX,encoding='utf-8').read(); app=open(APP,encoding='utf-8').read()
-m=re.search(r'number: 232,.*?name: "(.*?)", detail: "(.*?)", sources:', app, re.S); assert m
+m=re.search(r'number: 233,.*?name: "(.*?)", detail: "(.*?)", sources:', app, re.S); assert m
 headline=m.group(1); detail=m.group(2).replace('\\"','"')
 srcs=[("Euronews","https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack"),
 ("Le Monde","https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html"),
