@@ -2,7 +2,7 @@ import re, html
 IDX='/downloads/gh-site/index.html'; APP='/downloads/gn3/src/App.tsx'
 s=open(IDX,encoding='utf-8').read(); app=open(APP,encoding='utf-8').read()
 m=re.search(r'number: 229,.*?name: "(.*?)", detail: "(.*?)", sources:', app, re.S); assert m
-headline=m.group(1); detail=m.group(2)
+headline=m.group(1); detail=m.group(2).replace('\\"','"')
 srcs=[("BBC News","https://www.bbc.com/news/articles/cm4gg0p7ljnyo"),
 ("Al Jazeera","https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"),
 ("NPR","https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"),
