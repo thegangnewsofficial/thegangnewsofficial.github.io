@@ -476,7 +476,7 @@
   "www.apnews.com"
  ],
  "النهار": [
-  "www.naharnet.com"
+  "www.annahar.com"
  ],
  "واس": [
   "www.spa.gov.sa"
@@ -489,5 +489,12 @@
  ],
  "Los Angeles Times": [
   "www.latimes.com"
+ ],
+ "الشرق الأوسط": [
+  "aawsat.com",
+  "www.aawsat.com"
+ ],
+ "بوابة الشروق": [
+  "www.shorouknews.com"
  ]
 }
