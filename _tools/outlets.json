@@ -1,4 +1,8 @@
-{ "GOV.UK": [
+{ "Autoriteit Persoonsgegevens": [
+  "www.autoriteitpersoonsgegevens.nl",
+  "autoriteitpersoonsgegevens.nl"
+ ],
+ "GOV.UK": [
   "www.gov.uk",
   "gov.uk"
  ],
