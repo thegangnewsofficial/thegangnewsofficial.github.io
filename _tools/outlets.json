@@ -605,5 +605,8 @@
   "global.chinadaily.com.cn",
   "english.news.cn",
   "www.mfa.gov.cn"
+ ],
+ "SCMP": [
+  "www.scmp.com"
  ]
 }
