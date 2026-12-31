@@ -470,7 +470,8 @@
   "www.annahar.com"
  ],
  "واس": [
-  "www.spa.gov.sa"
+  "www.spa.gov.sa",
+  "spa.gov.sa"
  ],
  "Europa Press": [
   "www.europapress.es"
@@ -646,5 +647,8 @@
  ],
  "القدس": [
   "alquds.com"
+ ],
+ "عكاظ": [
+  "www.okaz.com.sa"
  ]
 }
