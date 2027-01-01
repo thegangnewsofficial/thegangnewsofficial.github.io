@@ -43,3 +43,14 @@ if bad:
     sys.exit(1)
 print('page check OK: homepage hero, %d cards and %d story pages all carry a body and sources'
       % (len(re.findall(r'<article class="story">', idx)), len(glob.glob('stories/*.html'))))
+
+# structural guard: exactly one doctype/head/body and no duplicated head fragment
+for tok, want in [('<!doctype html>', 1), ('<head', 1), ('</head>', 1), ('<body', 1),
+                  ('<meta charset="utf-8">', 1), ('<title>', 1)]:
+    n = idx.count(tok)
+    if n != want:
+        print('PAGE CHECK FAILED — index.html has %d x %r (expected %d)' % (n, tok, want))
+        sys.exit(1)
+if idx.count('<html lang="en">') != 1:
+    print('PAGE CHECK FAILED — index.html contains a duplicated head fragment')
+    sys.exit(1)
