@@ -1,4 +1,5 @@
-{ "الخبر": [
+{
+ "الخبر": [
   "www.elkhabar.com",
   "elkhabar.com"
  ],
@@ -153,7 +154,6 @@
   "www.gov.uk",
   "gov.uk"
  ],
-
  "يورونيوز عربية": [
   "arabic.euronews.com"
  ],
@@ -316,7 +316,8 @@
  ],
  "وفا": [
   "english.wafa.ps",
-  "www.wafa.ps"
+  "www.wafa.ps",
+  "wafa.ps"
  ],
  "Maspero": [
   "www.maspero.eg"
